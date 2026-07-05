@@ -1,0 +1,50 @@
+Changed database context to 'VayuAir'.
+
+(0 rows affected)
+
+(0 rows affected)
+
+(0 rows affected)
+
+(0 rows affected)
+
+(0 rows affected)
+
+(0 rows affected)
+
+(515 rows affected)
+
+(24 rows affected)
+
+(10 rows affected)
+
+(1500 rows affected)
+
+(2000 rows affected)
+
+(40000 rows affected)
+tbl|rows
+---|----
+DimDate|515
+DimAirport|24
+DimAircraft|10
+DimPassenger|1500
+DimFlight|2000
+FactTicketSales|40000
+
+(6 rows affected)
+bronze_booking_rows|fact_ticket_sales_rows
+-------------------|----------------------
+40000|40000
+
+(1 rows affected)
+unresolved_fact_fk_rows
+-----------------------
+0
+
+(1 rows affected)
+confirmed_fare_revenue|confirmed_tax_revenue|confirmed_total_revenue
+----------------------|---------------------|-----------------------
+562881028.00|83786223.36|646667251.36
+
+(1 rows affected)

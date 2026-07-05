@@ -1,0 +1,20 @@
+Changed database context to 'VayuAir'.
+candidate_column|classification|modelling_note
+----------------|--------------|--------------
+aircraft_code|DIMENSION KEY|Business key resolved to DimAircraft.
+booking_date|DIMENSION KEY|Calendar role resolved to DimDate as booking_date_key.
+booking_id|DIMENSION KEY|Degenerate dimension kept directly on the fact for ticket traceability.
+booking_status|DIMENSION KEY|Categorical descriptor used for revenue filtering.
+dest_airport_code|DIMENSION KEY|Business key resolved to DimAirport for the destination airport.
+fare_class|DIMENSION KEY|Categorical descriptor; I would model it as a small fare-class dimension if analysis required it.
+flight_date|DIMENSION KEY|Calendar role resolved to DimDate for scheduled flight date.
+flight_id|DIMENSION KEY|Business key resolved to DimFlight.flight_sk.
+flight_number|DIMENSION KEY|Flight descriptor from the joined bronze flight row.
+origin_airport_code|DIMENSION KEY|Business key resolved to DimAirport for the origin airport.
+passenger_id|DIMENSION KEY|Business key resolved to DimPassenger.passenger_sk.
+travel_date|DIMENSION KEY|Calendar role resolved to DimDate as travel_date_key.
+fare_amount|MEASURE|Additive monetary measure.
+miles_earned|MEASURE|Additive loyalty measure.
+tax_amount|MEASURE|Additive monetary measure.
+
+(15 rows affected)

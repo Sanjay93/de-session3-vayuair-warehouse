@@ -1,0 +1,42 @@
+Changed database context to 'VayuAir'.
+
+(13 rows affected)
+
+(24 rows affected)
+
+(24 rows affected)
+airport_code|airport_name|city|country|region
+------------|------------|----|-------|------
+CDG|Charles de Gaulle|Paris|France|Europe
+FRA|Frankfurt|Frankfurt|Germany|Europe
+HKG|Hong Kong Intl|Hong Kong|Hong Kong|East Asia
+AMD|Sardar Vallabhbhai Patel|Ahmedabad|India|South Asia
+BLR|Kempegowda Intl|Bengaluru|India|South Asia
+MAA|Chennai Intl|Chennai|India|South Asia
+DEL|Indira Gandhi Intl|Delhi|India|South Asia
+GOI|Goa Intl|Goa|India|South Asia
+HYD|Rajiv Gandhi Intl|Hyderabad|India|South Asia
+COK|Cochin Intl|Kochi|India|South Asia
+CCU|Netaji Subhas Chandra Bose|Kolkata|India|South Asia
+BOM|Chhatrapati Shivaji|Mumbai|India|South Asia
+PNQ|Pune Intl|Pune|India|South Asia
+KUL|Kuala Lumpur Intl|Kuala Lumpur|Malaysia|Southeast Asia
+KTM|Tribhuvan Intl|Kathmandu|Nepal|South Asia
+DOH|Hamad Intl|Doha|Qatar|Middle East
+SIN|Changi|Singapore|Singapore|Southeast Asia
+CMB|Bandaranaike Intl|Colombo|Sri Lanka|South Asia
+BKK|Suvarnabhumi|Bangkok|Thailand|Southeast Asia
+AUH|Zayed Intl|Abu Dhabi|United Arab Emirates|Middle East
+DXB|Dubai Intl|Dubai|United Arab Emirates|Middle East
+LHR|Heathrow|London|United Kingdom|Europe
+JFK|John F Kennedy Intl|New York|United States|North America
+SFO|San Francisco Intl|San Francisco|United States|North America
+
+(24 rows affected)
+tbl|rows
+---|----
+DimCountry|13
+DimCity|24
+DimAirport|24
+
+(3 rows affected)

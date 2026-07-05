@@ -1,0 +1,47 @@
+Changed database context to 'VayuAir'.
+Partition scheme 'ps_VayuAir_MonthlyDateKey' has been created successfully. 'PRIMARY' is marked as the next used filegroup in partition scheme 'ps_VayuAir_MonthlyDateKey'.
+
+(40000 rows affected)
+partition_number|min_date_key|max_date_key|rows_in_partition
+----------------|------------|------------|-----------------
+1|20250101|20250131|2425
+2|20250201|20250228|2678
+3|20250301|20250331|2745
+4|20250401|20250430|2592
+5|20250501|20250531|2838
+6|20250601|20250630|3120
+7|20250701|20250731|2861
+8|20250801|20250831|2738
+9|20250901|20250930|2281
+10|20251001|20251031|2600
+11|20251101|20251130|2432
+12|20251201|20251231|2796
+13|20260101|20260131|2806
+14|20260201|20260228|2127
+15|20260301|20260331|2961
+
+(15 rows affected)
+partitioned_fact_rows
+---------------------
+40000
+
+(1 rows affected)
+june_2025_ticket_rows|june_2025_total_amount
+---------------------|----------------------
+3120|54701588.96
+
+(1 rows affected)
+Table 'FactTicketSales_Partitioned'. Scan count 2, logical reads 37, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.
+business_ticket_rows|business_total_amount
+--------------------|---------------------
+4779|230429680.24
+
+(1 rows affected)
+Table 'FactTicketSales_Partitioned'. Scan count 16, logical reads 447, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.
+
+Actual plan files saved:
+06_plan_partition_key.sqlplan
+06_plan_non_partition.sqlplan
+Runtime partition summary from actual plan XML:
+Partition-key filter: PartitionCount=2 Range=6-7
+Non-partition filter: PartitionCount=16 Range=1-16

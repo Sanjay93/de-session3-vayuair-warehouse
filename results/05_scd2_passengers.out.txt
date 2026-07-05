@@ -1,0 +1,35 @@
+Changed database context to 'VayuAir'.
+
+(1500 rows affected)
+
+(200 rows affected)
+
+(250 rows affected)
+
+(200 rows affected)
+scd_rows|current_rows|expired_rows|distinct_passengers
+--------|------------|------------|-------------------
+1750|1550|200|1550
+
+(1 rows affected)
+changed_passengers_with_two_versions
+------------------------------------
+200
+
+(1 rows affected)
+brand_new_passengers_with_one_current_row
+-----------------------------------------
+50
+
+(1 rows affected)
+sample_type|passenger_sk|passenger_id|passenger_name|home_airport_code|frequent_flyer_tier|is_current|effective_from|effective_to
+-----------|------------|------------|--------------|-----------------|-------------------|----------|--------------|------------
+changed passenger sample|1|700000|Kabir Sharma|PNQ|Blue|0|2024-09-19|2026-07-04
+changed passenger sample|1551|700000|Kabir Sharma|PNQ|Silver|1|2026-07-05|9999-12-31
+
+(2 rows affected)
+sample_type|passenger_sk|passenger_id|passenger_name|home_airport_code|frequent_flyer_tier|is_current|effective_from|effective_to
+-----------|------------|------------|--------------|-----------------|-------------------|----------|--------------|------------
+new passenger sample|1529|900000|Karan Nair|KUL|Blue|1|2026-07-05|9999-12-31
+
+(1 rows affected)
